@@ -1,0 +1,7 @@
+sentences = [
+    "The quick brown fox jumps over the lazy dog.",
+    "Typing is a useful skill to learn.",
+    "Practice makes perfect.",
+    "Hello and welcome to the typing test.",
+    "Python is fun to learn and use."
+]
